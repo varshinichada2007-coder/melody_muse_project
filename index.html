@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.main-header {
+    background-color: #2c003e;
+    padding: 15px;
+    border-bottom: 2px solid #3A3A3A;
+    border-radius: 10px;
+}
+
+.heading {
+    text-align: center;
+    background: linear-gradient(90deg, #9933FF, #FF5733);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: "normal";
+    font-size: 34px;
+
+}
+
+.header-content {
+    max-width: 1200px;
+    max-height: 1400px;
+    margin: auto;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar-image {
+    height: 100px;
+    width: 100px;
+    border-radius: 15px;
+}
+
+.navbar-image:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(255, 87, 51, 0.3);
+}
+
+.nav-link {
+    color: #E0E0E0;
+    text-decoration: none;
+    margin-left: 10px;
+    padding: 5px;
+    border-radius: 5px;
+    font-size: 20px;
+    font-family: "normal";
+}
+
+.nav-link:hover {
+    background-color: #8A2BE2;
+    color: white;
+}
+
+.singer-img {
+    height: 100px;
+    width: 100px;
+    border-radius: 8px;
+}
+
+.singer-profile-section {
+    margin-top: 40px;
+    padding: 20px 0;
+}
+
+.subsection-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #FF5733;
+    margin-bottom: 20px;
+}
+
+.singer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+.Homepage {
+    text-align: left;
+    background-image: url("https://t3.ftcdn.net/jpg/02/21/36/46/360_F_221364612_g7V74caMhrOe5AF7kM0NLAzBKvz0eQFB.jpg");
+    border-radius: 20px;
+    height: 70vw;
+    margin: 15px;
+    background-size: cover;
+}
+
+.singer-card {
+    background-color: #1E1E1E;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.singer-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(255, 87, 51, 0.3);
+}
+
+
+.singer-card h4 {
+    margin-bottom: 5px;
+    font-weight: 700;
+    color: #E0E0E0;
+}
+
+.singer-card p {
+    font-size: 16px;
+    color: #B0B0B0;
+    margin-bottom: 15px;
+}
+
+.action-btn {
+    background-color: #FF5733;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 50px;
+    font-weight: 600;
+}
+
+.bottom-section {
+    text-align: center;
+    background-color: #e6f6ff;
+    padding: 10px;
+}
+
+.card-item {
+    text-align: center;
+    background-color: white;
+    width: 140px;
+    border-radius: 9px;
+    padding: 10px;
+    margin: 10px;
+}
+
+.card-image {
+    height: 100px;
+    width: 100px;
+}
+
+.card-name {
+    color: #616e7c;
+    font-family: "Roboto";
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.card-para {
+    color: #323f4b;
+    font-family: "Roboto";
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.subsection-title {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.heading {
+    text-align: center;
+    background: linear-gradient(90deg, #9933FF, #FF5733);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 34px;
+    margin: 10px;
+    padding: 10px;
+    font-size: 30px;
+    font-family: normal;
+}
+
+.paragraph {
+    margin: 15px;
+    font-size: 20px;
+    font-family: Sans-Serif;
+    color: white;
+    font-style: italic;
+}
+
+.head1 {
+    margin: 15px;
+    font-size: 28px;
+    font-family: "Roboto";
+    color: white;
+    font-style: italic;
+}
+
+.button1 {
+    margin: 15px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: magenta;
+    color: white;
+}
+
+.button1:hover {
+    background-color: white;
+    color: magenta;
+    font-weight: bold;
+}
+
+.para {
+    font-size: 20px;
+    color: white;
+    font-family: "Roboto";
+    margin: 15px;
+    font-style: italic;
+}
+
+#Createsongs {
+    background: linear-gradient(45deg, #ff6b6b, #4ecdc4, #ffeaa7);
+    border-radius: 10px;
+    margin: 10px;
+    padding: 10px;
+}
+
+.para1 {
+    font-size: 18px;
+    color: purple;
+}
+
+.head {
+    color: black;
+}
+
+button {
+    background: linear-gradient(45deg, #ff6b6b, #ffeaa7);
+    color: white;
+    border: none;
+    padding: 16px 10px;
+    border-radius: 25px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+input {
+    padding: 15px;
+    border: 2px solid #4ecdc4;
+    border-radius: 25px;
+    width: 60vw;
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.songs-card {
+    background-color: #1E1E1E;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 16px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 250px;
+    width: 250px;
+}
+
+.song-img {
+    height: 100px;
+    width: 100px;
+    border-radius: 8px;
+}
+
+.songs-card h4 {
+    margin: 15px;
+    font-weight: 700;
+    color: white;
+    padding: 10px;
+}
+
+.songs-card p {
+    font-size: 16px;
+    color: white;
+    margin: 15px;
+}
+
+.cards-row {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.head3 {
+    font-size: 24px;
+    font-style: italic;
+    font-family: Sans-Serif;
+}
+
+.head4 {
+    font-size: 16px;
+    font-style: italic;
+    color: grey;
+}
+
+.para2 {
+    color: pink;
+    font-style: italic;
+    font-size: 12px;
+}
+
+.saved-cards {
+    background-color: #1E1E1E;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 16px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 250px;
+    width: 250px;
+}
+
+.download-cards {
+    background-color: #1E1E1E;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 16px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 250px;
+    width: 250px;
+}
+
+.img {
+    height: 100px;
+    width: 100px;
+    border-radius: 8px;
+}
+
+.profilepage {
+    text-align: left;
+    border-radius: 20px;
+    height: 70vw;
+    margin: 15px;
+    background-color: white;
+}
+
+.image1 {
+    height: 250px;
+    width: 250px;
+    border-radius: 10px;
+    margin: auto;
+}
+
+p {
+    font-size: 26px;
+    font-weight: bold;
+    color: white;
+}
+
+.profile-para {
+    font-size: 24px;
+    font-weight: none;
+    font-family: normal;
+    color: grey;
+}
+
+.profile-para1 {
+    font-size: 24px;
+    font-weight: none;
+    color: blue;
+}
+    </style>
+</head>
+
+<body>
+    <div id="sectionfirstpage">
+        <header class="main-header">
+            <div class="header-content">
+                <a class="navbar-brand" href="#">
+                    <img src="https://i.pinimg.com/1200x/1b/b8/70/1bb8705afa178575ce97623eeac27a26.jpg" class="navbar-image" alt="" />
+                </a>
+                <nav>
+                    <a href="#Home" class="nav-link active"><i class="fas fa-home"></i> Home</a>
+                    <a href="#Playlists" class="nav-link">Playlists</a>
+                    <a href="#Mysongs" class="nav-link">My Songs</a>
+                    <a href="#Createsongs" class="nav-link">Create Song</a>
+                </nav>
+            </div>
+        </header>
+
+        <section id="Home">
+            <div class="Homepage">
+                <h1 class="heading">MELODY MUSE</h1>
+                <p class="paragraph">Welcome to the world of Music!</p>
+                <h2 class="head1">This Month's Record Breaking Albums!</h2>
+                <p class="para">Listen to Talyor Swift's song "Elizabeth Taylor"!</p>
+                <button class="button1" onclick="display('card')">Listen Now</button>
+            </div>
+        </section>
+
+
+        <section class="singer-profile-section">
+            <h3 class="sub-title">Featured Artists</h3>
+            <div class="singer-grid" id="singerGrid">
+                <div class="singer-card">
+                    <img src="https://www.allaboutmusic.in/wp-content/uploads/2025/08/Shreya-Ghoshal.webp" alt="Shreya Ghoshal" class="singer-img">
+                    <h4>Shreya Ghoshal</h4>
+                    <p>Queen of Melody, Indian Playback Singer</p>
+                    <button class="action-btn" onclick="display('card1')"><i class="fas fa-plus"></i> Follow</button>
+                </div>
+
+                <div class="singer-card">
+                    <img src="https://spbindia.com/wp-content/uploads/2018/11/spb-profile-01.png?v=1595571287" alt="S. P. Balasubrahmanyam" class="singer-img">
+                    <h4>S. P. B.</h4>
+                    <p>Legendary Indian Playback Singer</p>
+                    <button class="action-btn" onclick="display('card2')"><i class="fas fa-plus"></i> Follow</button>
+                </div>
+
+                <div class="singer-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Arijit_Singh_performance_at_MMRDA_ground_Mumbai_in_2018.jpg/250px-Arijit_Singh_performance_at_MMRDA_ground_Mumbai_in_2018.jpg" alt="Arijit Singh" class="singer-img">
+                    <h4>Arijit Singh</h4>
+                    <p>The Voice of Modern Bollywood</p>
+                    <button class="action-btn"><i class="fas fa-plus"></i> Follow</button>
+                </div>
+
+                <div class="singer-card">
+                    <img src="https://s.saregama.tech/image/c/m/9/f4/8f/anirudh-ravichander_1644397954.jpg" class="singer-img">
+                    <h4>Anirudh Ravichander</h4>
+                    <p>Youth Icon & Music Composer</p>
+                    <button class="action-btn"><i class="fas fa-plus"></i> Follow</button>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="Createsongs">
+            <h1 class="head">Turn any Topic into a Song!</h1>
+            <p class="para1">Enter a topic, and watch Melody Muse makes it into a unique melody.</p>
+            <p class="para1">No limits-Just Creativity!</p>
+            <div class="generate-form">
+                <input type="text" id="topic-input" placeholder="e.g., 'A rainy forest adventure'">
+                <button id="generate-btn" onclick="generateSong()">Generate Song</button>
+            </div>
+            <div id="generated-song" style="display:none;">
+                <h3>Your Generated Song: <span id="song-title">Rainy Forest Adventure</span></h3>
+                <audio controls id="song-audio" src="placeholder.mp3"></audio>
+                <p>Singer: <span id="singer">Echo Vox</span> | Music Director: <span id="director">Harmony AI</span></p>
+            </div>
+        </section>
+
+        <section id="Playlists">
+            <div class="cards-row">
+                <div class="songs-card d-flex flex-column">
+                    <img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/16/bf/a4/16bfa45c-4478-6662-b056-5b7828d73405/199066860069.jpg/1200x630bb.jpg" alt="" class="song-img">
+                    <h4>premalo</h4>
+                    <p>Anurag Kulkarni</p>
+                    <button class="action-btn" onclick="display('songcards1')"><i class="fas fa-plus"></i>Listen Now</button>
+                </div>
+
+                <div class="songs-card d-flex flex-column">
+                    <img src="https://www.telugubulletin.com/wp-content/uploads/2025/07/IMG-20250718-WA0051-696x975.jpg" alt="" class="song-img">
+                    <h4>Nuvvunte Chaley</h4>
+                    <p>Anirudh Ravichander</p>
+                    <button class="action-btn" onclick="display('"><i class="fas fa-plus"></i>Listen Now</button>
+                </div>
+            </div>
+
+            <div class="cards-row">
+                <div class="songs-card d-flex flex-column">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYi4GBh5IlfiIT7KjZQuIeML1kqpwX2-Wnig&s" alt="" class="song-img">
+                    <h4>nuvvu navvukuntu</h4>
+                    <p>Kapil Kapilan</p>
+                    <button class="action-btn"><i class="fas fa-plus"></i>Listen Now</button>
+                </div>
+
+                <div class="songs-card d-flex flex-column">
+                    <img src="https://c.saavncdn.com/411/Chuttamalle-From-Devara-Part-1-Telugu-2024-20240805181008-500x500.jpg" alt="" class="song-img">
+                    <h4>Chuttamalle</h4>
+                    <p>Anirudh Ravichander</p>
+                    <button class="action-btn" onclick="display('"><i class="fas fa-plus"></i>Listen Now</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="Mysongs">
+            <h1 class="head3">Saved Songs</h1>
+            <div class="cards-row">
+                <div class="saved-cards d-flex flex-column">
+                    <img src="https://i.ytimg.com/vi/yWHrYNP6j4k/maxresdefault.jpg" alt="" class="img">
+                    <h4 class="head4">Justin Bieber</h4>
+                    <p class="para2">Famous Canada Singer</p>
+                    <button class="action-btn"><i class="fas fa-plus"></i>Listen Now</button>
+                </div>
+
+                <div class="saved-cards d-flex flex-column">
+                    <img src="https://i.ytimg.com/vi/qaf4cDPsW68/sddefault.jpg?v=6703aa2a" alt="" class="img">
+                    <h4 class="head4">Ramya Behara</h4>
+                    <p class="para2"> Indian Playback Singer</p>
+                    <button class="action-btn"><i class="fas fa-plus"></i>Listen Now</button>
+                </div>
+            </div>
+
+            <h1 class="head3">Downloaded Songs</h1>
+            <div class="cards-row">
+                <div class="download-cards d-flex flex-column">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/f/ff/Tum_Hi_Ho_cover.jpeg" alt="" class="img">
+                    <h4 class="head4">Arijit Singh</h4>
+                    <p class="para2">Famous Indian Singer</p>
+                    <button class="action-btn"><i class="fas fa-plus"></i>Listen Now</button>
+                </div>
+
+                <div class="download-cards d-flex flex-column">
+                    <img src="https://i.scdn.co/image/ab67616d0000b273073c72526f36ed8e2c1d8851" alt="" class="img">
+                    <h4 class="head4">Armaan Malik</h4>
+                    <p class="para2"> Indian Playback Singer</p>
+                    <button class="action-btn"><i class="fas fa-plus"></i>Listen Now</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="card1" class="biopage">
+            <div class="profilepage">
+                <img src="https://www.allaboutmusic.in/wp-content/uploads/2025/08/Shreya-Ghoshal.webp" class="image1" />
+                <p>Shreya Ghoshal</p>
+                <p class="profile-para1">50,820,665 MONTHLY LISTENERS.</p>
+                <p class="profile-para">Indian vocal prodigy Shreya Ghoshal began her impressive career at age four.Raised in a high-achieving family,parented by a nuclear engineer father and literally scholar mother, Shreya displayed immense talent early on.Trained initially by her mother, she began her formal study of Hindustani classical music in the nearby town of Kota.Her breakthrough into the mainstream media came when she auditioned and was accepted onto the music talent search show Sa Re Ga Ma Pa on Zee TV. </p>
+                <p class="profile-para1">She is in 53rd place in the world.</p>
+                <button onclick="goBack()">Back</button>
+            </div>
+        </section>
+
+        <script>
+            function display(bioId) {
+                // Hide the grid
+                document.getElementById('singerGrid').style.display = 'none';
+                // Hide all biopages
+                var bios = document.getElementsByClassName('biopage');
+                for (var i = 0; i < bios.length; i++) {
+                    bios[i].style.display = 'none';
+                }
+                // Show selected biopage
+                document.getElementById(bioId).style.display = 'block';
+            }
+
+            function goBack() {
+                // Hide all biopages
+                var bios = document.getElementsByClassName('biopage');
+                for (var i = 0; i < bios.length; i++) {
+                    bios[i].style.display = 'none';
+                }
+                // Show the grid
+                document.getElementById('singerGrid').style.display = 'flex';
+            }
+        </script>
+    </div>
+</body>
+
+</html>
